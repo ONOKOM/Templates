@@ -10,6 +10,7 @@
     "device": {
         "name": "ONOKOM-AIR-FJ-1-MB-B",
         "id": "ONOKOM-AIR-FJ-1-MB-B",
+        "response_timeout_ms": 1,
         "groups": [
             {
                 "title": "General",
@@ -355,25 +356,23 @@
             },
             {
                 "name": "Smart eye",
+                "enabled": false,
                 "reg_type": "holding",
                 "address": 12,
                 "type": "value",
                 "format": "u16",
                 "min": 0,
-                "max": 2,
+                "max": 1,
                 "sporadic": false,
                 "group": "general",
                 "enum": [
                     0,
-                    1,
-                    2
+                    1
                 ],
                 "enum_titles": [
-                    "Disabled",
-                    "To person",
-                    "From person"
-                ],
-                "condition": "Show_fan_as_range!=1"
+                    "Off",
+                    "On"
+                ]
             },
             {
                 "name": "External air temperature",
@@ -877,7 +876,7 @@
         ],
         "translations": {
             "en": {
-                "template_title": "ONOKOM AIR FJ-1-MB-B (Adapter for household FJ systems)",
+                "template_title": "ONOKOM AIR FJ-1-MB-B (Adapter for household Fujitsu systems)",
                 "Error 27": "11 - Serial communication error",
                 "Error 28": "12 - Wired remote controller communication error / Server room control communication error",
                 "Error 33": "15 - Check run unfinished / Automatic airflow adjustment error",
@@ -979,9 +978,7 @@
                 "Quiet mode": "Режим тихий",
                 "Turbo mode": "Режим турбо",
                 "Smart eye": "Умный глаз",
-                "Disabled": "Отключен",
-                "To person": "Поток на человека",
-                "From person": "Поток от человека",
+                "On": "Включен",
                 "External air temperature": "Температура с внешнего датчика",
                 "Indoor air temperature": "Температура воздуха в помещении",
                 "Target temperature": "Целевая температура",
@@ -1081,7 +1078,7 @@
                 "Error 264": "A5 - Ошибка низкого давления",
                 "Error 336": "J2 - Ошибка ответвительных коробок (гибкая работа нескольких модулей)",
                 "AC connected": "Кондиционер подключен",
-                "template_title": "ONOKOM AIR FJ-1-MB-B (Адаптер для бытовых систем FJ)"
+                "template_title": "ONOKOM AIR FJ-1-MB-B (Адаптер для бытовых систем Fujitsu)"
             }
         }
     }

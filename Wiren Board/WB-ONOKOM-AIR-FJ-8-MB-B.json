@@ -488,6 +488,36 @@
                 "condition": "Show_vanes_as_range!=1"
             },
             {
+                "name": "Vertical vanes",
+                "reg_type": "holding",
+                "address": 10,
+                "type": "range",
+                "format": "u16",
+                "min": 0,
+                "max": 1,
+                "sporadic": false,
+                "group": "vanes",
+                "condition": "Show_vanes_as_range==1"
+            },
+            {
+                "name": "Vertical vanes",
+                "reg_type": "holding",
+                "address": 10,
+                "type": "value",
+                "format": "u16",
+                "sporadic": false,
+                "group": "vanes",
+                "enum": [
+                    0,
+                    1
+                ],
+                "enum_titles": [
+                    "Stop",
+                    "Swing"
+                ],
+                "condition": "Show_vanes_as_range!=1"
+            },
+            {
                 "name": "Vanes swing",
                 "reg_type": "holding",
                 "address": 11,
@@ -522,34 +552,28 @@
                 "condition": "Show_vanes_as_range!=1"
             },
             {
-                "name": "Vertical vanes",
+                "name": "Next vanes position:",
                 "reg_type": "holding",
-                "address": 10,
-                "type": "range",
-                "format": "u16",
-                "min": 0,
-                "max": 1,
-                "sporadic": false,
+                "address": 1003,
+                "type": "text",
+                "format": "string",
                 "group": "vanes",
-                "condition": "Show_vanes_as_range==1"
+                "readonly": true,
+                "string_data_size": 2
             },
             {
-                "name": "Vertical vanes",
+                "name": "Horizontal vanes position",
                 "reg_type": "holding",
-                "address": 10,
-                "type": "value",
-                "format": "u16",
-                "sporadic": false,
-                "group": "vanes",
-                "enum": [
-                    0,
-                    1
-                ],
-                "enum_titles": [
-                    "Stop",
-                    "Swing"
-                ],
-                "condition": "Show_vanes_as_range!=1"
+                "address": 1002,
+                "type": "pushbutton",
+                "group": "vanes"
+            },
+            {
+                "name": "Vertical vanes position",
+                "reg_type": "holding",
+                "address": 1001,
+                "type": "pushbutton",
+                "group": "vanes"
             },
             {
                 "name": "Eco mode",
@@ -645,38 +669,6 @@
                 "type": "text",
                 "format": "u32",
                 "group": "hw_info"
-            },
-            {
-                "name": "Reboot Device",
-                "enabled": false,
-                "reg_type": "holding",
-                "address": 120,
-                "type": "pushbutton",
-                "group": "setup"
-            },
-            {
-                "name": "Next vanes position:",
-                "reg_type": "holding",
-                "address": 1003,
-                "type": "text",
-                "format": "string",
-                "group": "setup",
-                "readonly": true,
-                "string_data_size": 2
-            },
-            {
-                "name": "Horizontal vanes position",
-                "reg_type": "holding",
-                "address": 1002,
-                "type": "pushbutton",
-                "group": "setup"
-            },
-            {
-                "name": "Vertical vanes position",
-                "reg_type": "holding",
-                "address": 1001,
-                "type": "pushbutton",
-                "group": "setup"
             },
             {
                 "name": "Gateway mode",
@@ -961,11 +953,14 @@
                 "Horizontal vanes": "Горизонтальные жалюзи",
                 "Stop": "Остановлены",
                 "Swing": "Качание",
+                "Vertical vanes": "Вертикальные жалюзи",
                 "Vanes swing": "Качание жалюзи",
                 "Horizontal and vertical vanes swing": "Качание горизонтальных и вертикальных жалюзи",
                 "Horizontal vanes swing": "Качание горизонтальных жалюзи",
                 "Vertical vanes swing": "Качание вертикальных жалюзи",
-                "Vertical vanes": "Вертикальные жалюзи",
+                "Next vanes position:": "Следующее положение:",
+                "Horizontal vanes position": "Горизонтальных жалюзи",
+                "Vertical vanes position": "Вертикальных жалюзи",
                 "Eco mode": "Режим эко",
                 "FW Version": "Версия прошивки",
                 "HW Version": "Версия устройства",
@@ -974,10 +969,6 @@
                 "Serial": "Серийный номер",
                 "Signature": "Сигнатура устройства",
                 "Uptime": "Время работы с момента включения (с)",
-                "Reboot Device": "Перезагрузить устройство",
-                "Next vanes position:": "Следующее положение:",
-                "Horizontal vanes position": "Горизонтальных жалюзи",
-                "Vertical vanes position": "Вертикальных жалюзи",
                 "Gateway mode": "Режим шлюза",
                 "LISTEN_ONLY": "Слушатель",
                 "EMULATE_M_WRC": "Главный",

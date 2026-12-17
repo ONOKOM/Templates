@@ -107,6 +107,22 @@
             ]
         },
         {
+            "name": "Температура воздуха на улице",
+            "visible": false,
+            "type": "TemperatureSensor",
+            "characteristics": [
+                {
+                    "type": "CurrentTemperature",
+                    "link": [
+                        {
+                            "type": "Double",
+                            "topicGet": "/devices/(1)/controls/Outdoor air temperature"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "name": "Скорость вентилятора",
             "type": "Fan",
             "characteristics": [
